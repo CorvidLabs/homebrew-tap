@@ -1,8 +1,8 @@
 class Threemd < Formula
   desc "CLI for the 3md format: Markdown extended along one free Z axis"
   homepage "https://github.com/CorvidLabs/3md"
-  url "https://github.com/CorvidLabs/3md/archive/refs/tags/v2.2.1.tar.gz"
-  sha256 "d8d44d0ef1fd07a6e8b7083af65e6e6b50dd3be76256d63024489cf6e1be57b7"
+  url "https://github.com/CorvidLabs/3md/archive/refs/tags/v2.2.2.tar.gz"
+  sha256 "a6fa133670806a11af16eea6b73b8bf1da5907b233ade2a9359e06328ea63ce9"
   license "MIT"
   head "https://github.com/CorvidLabs/3md.git", branch: "main"
 
