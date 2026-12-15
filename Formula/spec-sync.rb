@@ -1,30 +1,30 @@
 class SpecSync < Formula
   desc "Bidirectional spec-to-code validation for CI-enforced contracts"
   homepage "https://corvidlabs.xyz/spec-sync"
-  version "6.4.2"
+  version "6.4.3"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/CorvidLabs/spec-sync/releases/download/v#{version}/specsync-macos-aarch64.tar.gz"
-      sha256 "87e5a4ed3051af81bc25bdad519f276275f4a6db24abd80a2cd4d18e2f6a2bb0"
+      sha256 "2acb06312d4c057f443e8252055d96e942745260d0e560d49c95b77c006a3c0b"
     end
 
     on_intel do
       url "https://github.com/CorvidLabs/spec-sync/releases/download/v#{version}/specsync-macos-x86_64.tar.gz"
-      sha256 "3b3eaf556b7555ce212788dfe6d3c77791288a4e307b6986c63729c9a98fa4a2"
+      sha256 "7f275a1197317580ddfdaabddd6fd8ff20aa3be7f0caf2283b8e093741f3d86e"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/CorvidLabs/spec-sync/releases/download/v#{version}/specsync-linux-aarch64.tar.gz"
-      sha256 "85534a1d9ef6febaccafd46fa88ad8897c8cecc181b4bccb2555d313b49608c8"
+      sha256 "fbc5a700c37e6c3f8a9cf5bb7b37944eff21742d3917d09a92a7b15998ac069d"
     end
 
     on_intel do
       url "https://github.com/CorvidLabs/spec-sync/releases/download/v#{version}/specsync-linux-x86_64.tar.gz"
-      sha256 "f5224f6090284c6352781f841647af5b0603af8c9d649525cb6dc328380ce973"
+      sha256 "ff77d2da2b2002dc47be6602356d1e95a93c9a0d53f501963bd2356feb4e55a5"
     end
   end
 
