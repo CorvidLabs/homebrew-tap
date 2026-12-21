@@ -1,30 +1,30 @@
 class Hi < Formula
   desc "Acceptance criteria in human words, with permanent ids"
   homepage "https://corvidlabs.xyz/hi"
-  version "0.8.0"
+  version "1.0.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/CorvidLabs/hi/releases/download/v#{version}/hi-aarch64-apple-darwin.tar.gz"
-      sha256 "8f915a49407122431bf6c45e0cbe439eff31d5e324edf2eefe5891864b441f6a"
+      sha256 "8cb60073d0eedd5435eb0b3f19c39b6c6899791ee7f079f938d6a12e72c55d58"
     end
 
     on_intel do
       url "https://github.com/CorvidLabs/hi/releases/download/v#{version}/hi-x86_64-apple-darwin.tar.gz"
-      sha256 "542d7643883c05baca41dbe7b13fb1b15ed3fa537ddeea7d3c09a670e4ef340e"
+      sha256 "71d36a1e85006137e73bf0eef32b4eaf034c02b491d4f3d3bd89956d2fa7553b"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/CorvidLabs/hi/releases/download/v#{version}/hi-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "cf747e2bf6d7a9a12a5c2bd3c14ac25d7c93701978bcc0c53281131cf2792cfe"
+      sha256 "cb4626de6bc0f2986d04a6ecc8bf14aa20c4a81f079150c02c76c135fc4f0e05"
     end
 
     on_intel do
       url "https://github.com/CorvidLabs/hi/releases/download/v#{version}/hi-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "762bfdd88257ac78975e1b7d7b5c08487b93b5962b8c999b73b4d5d1bd173816"
+      sha256 "8b9826614be4f8c9258ab62e4c99939d6c82ec42674474e0a355290a9c0b7997"
     end
   end
 
