@@ -24,7 +24,7 @@ class Hi < Formula
 
     on_intel do
       url "https://github.com/CorvidLabs/hi/releases/download/v#{version}/hi-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8b9826614be4f8c9258ab62e4c99939d6c82ec42674474e0a355290a9c0b7997"
+      sha256 "8b9826614be4f8c9258ab62e4c99f39d6c82ec42674474e0a355290a9c0b7997"
     end
   end
 
